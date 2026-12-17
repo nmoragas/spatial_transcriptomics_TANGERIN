@@ -1,0 +1,11 @@
+El proces de split les diferents areas per slide esta pendent de millorar.
+Ara mateix un notbbok per mostra, poc optimitzat.
+
+Pendent mirar si es possible:
+    - 1 automatitzar selecció de ocrdenades utilitzant els punts refrencials de les slides de visium. Sino es possible:
+    - 2 Crear un unicnotbook per a laseleccio d'slides de totes les mostres, i que les cordenades es vagin guardan a un arxiu a utilitzar als seguents paos:
+    
+            1_find_coordinates.ipynb    ← UN SOL notebook, reutilitzable
+            2_slide_coordinates.csv     ← taula amb TOTES les làmines i les seves coordenades
+            3_split_areas.py            ← el que ja tens, sense canvis
+            run_split_batch.sh          ← SLURM ARRAY job, un per làmina, llegint del CSV

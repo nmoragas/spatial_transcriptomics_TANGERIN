@@ -1,0 +1,9 @@
+sample,slide,area,image_path
+V362_Area1,V13L17-362,A1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-362-Lame1_Visium_Area_A1.tif
+V362_Area2,V13L17-362,B1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-362-Lame1_Visium_Area_B1.tif
+V362_Area3,V13L17-362,C1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-362-Lame1_Visium_Area_C1.tif
+V362_Area4,V13L17-362,D1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-362-Lame1_Visium_Area_D1.tif
+V363_Area5,V13L17-363,A1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-363-Lame2_Visium_Area_A1.tif
+V363_Area6,V13L17-363,B1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-363-Lame2_Visium_Area_B1.tif
+V363_Area7,V13L17-363,C1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-363-Lame2_Visium_Area_C1.tif
+V363_Area8,V13L17-363,D1,/mnt/nas-0/hydra/ubs/shared/users/Nuria/tangerine_spatial_transcriptomics/results/1_preprocessing/1_tiff_images/split_visium/V13L17-363-Lame2_Visium_Area_D1.tif
